@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ιδιωτικότητα &amp; ασφάλεια στο διαδίκτυο</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <div class="brand-small">Ψηφιακή Ανατροφή · Ενότητα 4</div>
+        <div class="brand-title">Ιδιωτικότητα &amp; ασφάλεια</div>
+      </div>
+    </div>
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="top-right">
+      <div class="step-label" id="stepLabel">1 / 9</div>
+      <button class="home-btn" id="btnHome" type="button" aria-label="Επιστροφή στην αρχή" title="Επιστροφή στην αρχή">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h5v-5.5h3v5.5h5V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="stage">
+
+    <!-- 0. Εισαγωγή -->
+    <section class="screen" id="s0" data-title="Καλώς ήρθατε">
+      <div class="hero">
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 260 260">
+            <path class="sh-body" d="M130 22 L220 56 V126 C220 184 182 226 130 244 C78 226 40 184 40 126 V56 Z"/>
+            <path class="sh-in" d="M130 44 L200 70 V126 C200 172 170 206 130 222 C90 206 60 172 60 126 V70 Z"/>
+            <path class="sh-arc" d="M112 124 V108 a18 18 0 0 1 36 0 V124"/>
+            <rect class="sh-lock" x="102" y="122" width="56" height="44" rx="6"/>
+            <circle class="sh-key" cx="130" cy="140" r="6"/>
+            <rect class="sh-key" x="128" y="142" width="4" height="13" rx="1"/>
+          </svg>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow">Ψηφιακή Ανατροφή: Γονείς, Παιδιά, Οθόνες &amp; AI</p>
+          <h1 tabindex="-1">Ιδιωτικότητα &amp; ασφάλεια στο διαδίκτυο</h1>
+          <p class="lead">Το σπίτι μας έχει πια πολλές «πόρτες» προς το διαδίκτυο: το router, η κάμερα, το tablet, η κονσόλα. Σε αυτή την ενότητα θα τις εντοπίσετε, θα τις θωρακίσετε και θα μάθετε να αναγνωρίζετε τις απάτες, μαζί με τα παιδιά σας.</p>
+          <div class="meta-row">
+            <span class="chip"> ~ 30–35 λεπτά</span>
+            <span class="chip"> 6 διαδραστικές δραστηριότητες</span>
+            <span class="chip"> Τελικό κουίζ</span>
+          </div>
+          <button class="btn primary big" data-action="next">Ξεκινάμε →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Στόχοι -->
+    <section class="screen" id="s1" data-title="Τι θα μάθετε">
+      <h2 tabindex="-1">Τι θα κατακτήσετε σε αυτή την ενότητα</h2>
+      <div class="goal-grid">
+        <article class="goal" style="--d:0"><div class="goal-ico" aria-hidden="true">01</div><h3>Να θωρακίζετε</h3><p>τις συσκευές και το δίκτυο του σπιτιού, ξεκινώντας από τα απλά και πιο αποτελεσματικά βήματα.</p></article>
+        <article class="goal" style="--d:1"><div class="goal-ico" aria-hidden="true">02</div><h3>Να προστατεύετε</h3><p>τους λογαριασμούς σας με ισχυρούς κωδικούς και να ξεχωρίζετε τι είναι ασφαλές να μοιραστεί online.</p></article>
+        <article class="goal" style="--d:2"><div class="goal-ico" aria-hidden="true">03</div><h3>Να αναγνωρίζετε</h3><p>απάτες και ύποπτα μηνύματα, και να βοηθάτε το παιδί να ζητά βοήθεια όταν κάτι δεν του φαίνεται σωστό.</p></article>
+      </div>
+      <p class="note"><b>Σημείωση.</b> Δεν χρειάζονται τεχνικές γνώσεις. Σε καμία δραστηριότητα δεν χρειάζεται να πληκτρολογήσετε πραγματικούς κωδικούς ή προσωπικά στοιχεία.</p>
+    </section>
+
+    <!-- 2. Το σπίτι -->
+    <section class="screen" id="s2" data-title="Το ψηφιακό σπίτι" data-gate="house">
+      <h2 tabindex="-1"> Το ψηφιακό σπίτι μας</h2>
+      <p class="lead small">Πατήστε κάθε συσκευή, δείτε τον κίνδυνο και «θωρακίστε» την. <span class="counter"><b id="hsCount">0</b>/6 συσκευές</span></p>
+      <div class="house-layout">
+        <div class="house-col">
+          <div class="house" id="house">
+            <svg viewBox="0 0 600 360" class="house-bg" aria-hidden="true">
+              <rect x="0" y="330" width="600" height="30" class="h-ground"/>
+              <polygon points="40,130 300,22 560,130" class="h-roof"/>
+              <rect x="70" y="130" width="460" height="200" class="h-body"/>
+              <line x1="70" y1="230" x2="530" y2="230" class="h-line"/>
+              <line x1="300" y1="130" x2="300" y2="330" class="h-line"/>
+              <rect x="100" y="150" width="50" height="40" rx="4" class="h-win"/>
+              <rect x="450" y="150" width="50" height="40" rx="4" class="h-win"/>
+              <rect x="110" y="260" width="40" height="70" rx="4" class="h-door"/>
+              <g class="h-wifi"><path d="M270 86 a42 42 0 0 1 60 0"/><path d="M280 98 a28 28 0 0 1 40 0"/><path d="M290 110 a14 14 0 0 1 20 0"/></g>
+            </svg>
+            <div id="hsLayer"></div>
+          </div>
+          <div class="sec-meter" aria-live="polite">
+            <div class="sec-label">Ασφάλεια σπιτιού: <b id="secPct">0%</b></div>
+            <div class="sec-bar"><div class="sec-fill" id="secFill"></div></div>
+          </div>
+        </div>
+        <div class="hs-panel" id="hsPanel" aria-live="polite">
+          <div class="hs-empty"> Πατήστε μια συσκευή στο σπίτι για να δείτε τι κρύβει.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Κωδικοί -->
+    <section class="screen" id="s3" data-title="Ισχυροί κωδικοί" data-gate="pass">
+      <h2 tabindex="-1"> Φτιάξτε έναν ισχυρό κωδικό</h2>
+      <p class="lead small">Δοκιμάστε φανταστικούς κωδικούς και δείτε πώς αλλάζει η αντοχή τους. <b>Μην πληκτρολογείτε πραγματικούς κωδικούς.</b> Ό,τι γράφετε εδώ δεν αποθηκεύεται και δεν αποστέλλεται πουθενά. <span class="counter">Στόχος: «Ισχυρός» ή καλύτερα</span></p>
+      <div class="pw-layout">
+        <div class="pw-main">
+          <label class="pw-label" for="pwInput">Δοκιμαστικός κωδικός</label>
+          <div class="pw-field">
+            <input id="pwInput" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="π.χ. γράψτε κάτι και δείτε…" maxlength="64">
+            <button type="button" class="btn ghost" id="pwToggle" aria-pressed="false"> Εμφάνιση</button>
+          </div>
+          <div class="pw-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="pw-verdict" id="pwVerdict" aria-live="polite">Γράψτε κάτι για να ξεκινήσουμε.</div>
+          <div class="pw-time">Ενδεικτικός χρόνος για να «σπάσει»: <b id="pwTime">—</b></div>
+          <div class="btn-row">
+            <button class="btn primary" id="pwGen" type="button"> Φτιάξε μια φράση-κωδικό</button>
+            <button class="btn ghost" id="pwClear" type="button">↺ Καθάρισμα</button>
+          </div>
+        </div>
+        <ul class="checks pw-checks" id="pwChecks"></ul>
+      </div>
+      <p class="note"> <b>Φράση-κωδικός:</b> 4 τυχαίες λέξεις μαζί, με κεφαλαία, έναν αριθμό και ένα σύμβολο, είναι μακριά και δύσκολες στη μαντεψιά. Η γεννήτρια φτιάχνει ελληνικές λέξεις γραμμένες με λατινικούς χαρακτήρες (greeklish), που γράφονται παντού. Για τους υπόλοιπους λογαριασμούς, ένας <b>διαχειριστής κωδικών</b> και η <b>επαλήθευση σε δύο βήματα</b> κάνουν τη διαφορά.</p>
+    </section>
+
+    <!-- 4. Τι μοιραζόμαστε -->
+    <section class="screen" id="s4" data-title="Τι μοιραζόμαστε" data-gate="sort">
+      <h2 tabindex="-1"> Τι μοιράζομαι και τι όχι;</h2>
+      <p class="lead small">Πατήστε μια κάρτα και μετά το κουτί όπου ανήκει. <span class="counter"><b id="sortCount">0</b>/8 κάρτες</span></p>
+      <div class="sort-tray" id="sortTray" aria-label="Κάρτες προς ταξινόμηση"></div>
+      <div class="sort-fb" id="sortFb" aria-live="polite">Επιλέξτε μια κάρτα για να ξεκινήσετε.</div>
+      <div class="bins">
+        <button class="bin safe" data-cat="safe" type="button"><div class="bin-h"> Μπορώ να το μοιραστώ</div><ul></ul></button>
+        <button class="bin friends" data-cat="friends" type="button"><div class="bin-h"> Μόνο με άτομα που εμπιστεύομαι</div><ul></ul></button>
+        <button class="bin never" data-cat="never" type="button"><div class="bin-h"> Δεν το μοιράζομαι ποτέ</div><ul></ul></button>
+      </div>
+    </section>
+
+    <!-- 5. Phishing -->
+    <section class="screen" id="s5" data-title="Απάτη ή ασφαλές;" data-gate="phish">
+      <h2 tabindex="-1"> Απάτη ή ασφαλές;</h2>
+      <p class="lead small">Διαβάστε το μήνυμα και αποφασίστε. <span class="counter">Σωστές: <b id="phScore">0</b></span></p>
+      <div class="myth-dots" id="phDots" aria-hidden="true"></div>
+      <div class="ph-card" id="phCard" aria-live="polite">
+        <div class="ph-phone">
+          <div class="ph-head"><span class="ph-ico" id="phIco"></span><div><b id="phFrom"></b><div class="ph-chan" id="phChan"></div></div></div>
+          <div class="ph-bubble" id="phBody"></div>
+        </div>
+        <div class="ph-side">
+          <div class="myth-btns" id="phBtns">
+            <button class="btn myth-btn myth" data-ans="scam" type="button"> Απάτη / Επικίνδυνο</button>
+            <button class="btn myth-btn fact" data-ans="safe" type="button"> Φαίνεται ασφαλές</button>
+          </div>
+          <div class="myth-fb" id="phFb" hidden>
+            <div class="myth-verdict" id="phVerdict"></div>
+            <ul class="flags" id="phFlags"></ul>
+            <p id="phWhy"></p>
+            <button class="btn primary" id="phNext" type="button">Επόμενο μήνυμα →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Σενάριο -->
+    <section class="screen" id="s6" data-title="Σενάριο" data-gate="scenario">
+      <h2 tabindex="-1"> Σενάριο: «Ο άγνωστος στο παιχνίδι»</h2>
+      <div class="scn-layout">
+        <div class="scn-scene chat" id="scnScene" aria-hidden="true">
+          <div class="bub b1">Γεια! Παίζουμε μαζί; </div>
+          <div class="bub b2">Πάμε σε άλλη εφαρμογή να μιλήσουμε</div>
+          <div class="bub b3">Μην το πεις σε κανέναν </div>
+          <div class="chat-block"> Αποκλείστηκε</div>
+        </div>
+        <div class="scn-body">
+          <div class="trust">
+            <div class="trust-label">Εμπιστοσύνη &amp; ασφάλεια <b id="trustVal">5</b>/10</div>
+            <div class="trust-bar"><div class="trust-fill" id="trustFill"></div></div>
+          </div>
+          <div class="scn-story" id="scnStory" aria-live="polite"></div>
+          <div class="scn-choices" id="scnChoices"></div>
+          <div class="scn-fb" id="scnFb" hidden></div>
+          <button class="btn primary" id="scnNext" hidden>Συνέχεια →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Κουίζ -->
+    <section class="screen" id="s7" data-title="Κουίζ" data-gate="quiz">
+      <h2 tabindex="-1"> Τελικό κουίζ</h2>
+      <div class="quiz" id="quiz"></div>
+    </section>
+
+    <!-- 8. Σύνοψη -->
+    <section class="screen" id="s8" data-title="Σύνοψη">
+      <div class="badge-wrap" id="badgeWrap">
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="bd-ring"/><path d="M36 62 L54 80 L86 42" class="bd-check"/></svg>
+        </div>
+        <div>
+          <h2 tabindex="-1">Ολοκληρώσατε την Ενότητα 4!</h2>
+          <p class="lead small" id="finalLine"></p>
+        </div>
+      </div>
+      <h3 class="sub">Τα 5 βασικά σημεία</h3>
+      <ol class="takeaways">
+        <li style="--d:0"><b>Αλλάζουμε τους προεπιλεγμένους κωδικούς</b> σε router, κάμερες και κάθε νέα συσκευή, και κρατάμε τα συστήματα ενημερωμένα.</li>
+        <li style="--d:1"><b>Μακροί, διαφορετικοί κωδικοί.</b> Φράση-κωδικός, διαχειριστής κωδικών και επαλήθευση σε δύο βήματα για τους σημαντικούς λογαριασμούς.</li>
+        <li style="--d:2"><b>Σκεφτόμαστε πριν μοιραστούμε.</b> Διεύθυνση, κωδικοί και πρόγραμμα της οικογένειας δεν δημοσιεύονται.</li>
+        <li style="--d:3"><b>Σταματάμε, ελέγχουμε, μετά πατάμε.</b> Επείγον μήνυμα, ύποπτος σύνδεσμος ή αίτημα για κωδικό είναι κόκκινες σημαίες.</li>
+        <li style="--d:4"><b>Ανοιχτή επικοινωνία.</b> Αν το παιδί νιώθει ότι δεν θα κατηγορηθεί, θα έρθει να σας μιλήσει όταν κάτι το ανησυχεί.</li>
+      </ol>
+      <div class="help-box">
+        <b>Πού να ζητήσετε βοήθεια</b>
+        <ul>
+          <li>Άμεσος κίνδυνος: <b>112</b>.</li>
+          <li>Γραμμή στήριξης «Το Χαμόγελο του Παιδιού»: <b>1056</b>.</li>
+          <li>Καταγγελία ηλεκτρονικού εγκλήματος: Δίωξη Ηλεκτρονικού Εγκλήματος (<b>cyberalert.gr</b>).</li>
+        </ul>
+      </div>
+      <div class="next-box">
+        <b>Επόμενη ενότητα:</b> Διαδικτυακός εκφοβισμός &amp; ψυχική ευεξία. Μπορείτε να κλείσετε αυτό το παράθυρο και να συνεχίσετε από το μάθημα.
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="navbar">
+    <button class="btn ghost" id="btnBack" data-action="back">← Πίσω</button>
+    <div class="gate-hint" id="gateHint" aria-live="polite"></div>
+    <button class="btn primary" id="btnNext" data-action="next">Συνέχεια →</button>
+  </footer>
+</div>
+
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+
+<script src="js/scorm.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Οθόνες, χρόνος &amp; ισορροπία</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <div class="brand-small">Ψηφιακή Ανατροφή · Ενότητα 1</div>
+        <div class="brand-title">Οθόνες, χρόνος &amp; ισορροπία</div>
+      </div>
+    </div>
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="top-right">
+      <div class="step-label" id="stepLabel">1 / 8</div>
+      <button class="home-btn" id="btnHome" type="button" aria-label="Επιστροφή στην αρχή" title="Επιστροφή στην αρχή">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h5v-5.5h3v5.5h5V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="stage">
+
+    <!-- 0. Εισαγωγή -->
+    <section class="screen" id="s0" data-title="Καλώς ήρθατε">
+      <div class="hero">
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 260 260">
+            <circle cx="130" cy="130" r="120" class="ch-face"/>
+            <g transform="rotate(-90 130 130)"><circle class="ch-seg" style="--i:0" cx="130" cy="130" r="104" stroke="#8fb3e6" stroke-dasharray="242.04 411.41" stroke-dashoffset="0.00"/><circle class="ch-seg" style="--i:1" cx="130" cy="130" r="104" stroke="#7fcdb2" stroke-dasharray="160.36 493.09" stroke-dashoffset="-245.04"/><circle class="ch-seg" style="--i:2" cx="130" cy="130" r="104" stroke="#f3cf6a" stroke-dasharray="24.23 629.22" stroke-dashoffset="-408.41"/><circle class="ch-seg" style="--i:3" cx="130" cy="130" r="104" stroke="#a8d98a" stroke-dasharray="51.45 602.00" stroke-dashoffset="-435.63"/><circle class="ch-seg" style="--i:4" cx="130" cy="130" r="104" stroke="#f1a9c0" stroke-dasharray="78.68 574.77" stroke-dashoffset="-490.09"/><circle class="ch-seg" style="--i:5" cx="130" cy="130" r="104" stroke="#f4a58a" stroke-dasharray="78.68 574.77" stroke-dashoffset="-571.77"/></g>
+            <g class="ch-ticks"></g>
+            <line x1="130" y1="130" x2="130" y2="60" class="ch-min"/>
+            <line x1="130" y1="130" x2="130" y2="84" class="ch-hour"/>
+            <circle cx="130" cy="130" r="7" class="ch-pin"/>
+          </svg>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow">Ψηφιακή Ανατροφή: Γονείς, Παιδιά, Οθόνες &amp; AI</p>
+          <h1 tabindex="-1">Οθόνες, χρόνος &amp; ισορροπία</h1>
+          <p class="lead">Μια μέρα έχει μόνο 24 ώρες. Κάθε ώρα που δίνουμε σε κάτι, την παίρνουμε από κάτι άλλο. Σε αυτή την ενότητα θα το δείτε στην πράξη, με παιχνίδια, κάρτες και ένα σενάριο από την καθημερινότητα της οικογένειας.</p>
+          <div class="meta-row">
+            <span class="chip"> ~ 25–30 λεπτά</span>
+            <span class="chip"> 5 διαδραστικές δραστηριότητες</span>
+            <span class="chip"> Τελικό κουίζ</span>
+          </div>
+          <button class="btn primary big" data-action="next">Ξεκινάμε →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Στόχοι -->
+    <section class="screen" id="s1" data-title="Τι θα μάθετε">
+      <h2 tabindex="-1">Τι θα κατακτήσετε σε αυτή την ενότητα</h2>
+      <div class="goal-grid">
+        <article class="goal" style="--d:0">
+          <div class="goal-ico" aria-hidden="true">01</div>
+          <h3>Να κατανοείτε</h3>
+          <p>πώς η χρήση οθονών επηρεάζει την καθημερινότητα, τον ύπνο, τη διάθεση και τη συμπεριφορά των παιδιών.</p>
+        </article>
+        <article class="goal" style="--d:1">
+          <div class="goal-ico" aria-hidden="true">02</div>
+          <h3>Να ισορροπείτε</h3>
+          <p>τον χρόνο της ημέρας ώστε η οθόνη να μη διώχνει τον ύπνο, την κίνηση και την οικογενειακή ώρα.</p>
+        </article>
+        <article class="goal" style="--d:2">
+          <div class="goal-ico" aria-hidden="true">03</div>
+          <h3>Να επικοινωνείτε</h3>
+          <p>με το παιδί σας σε δύσκολες στιγμές, όπως το «κλείσιμο» της οθόνης, χωρίς εντάσεις και με σαφείς κανόνες.</p>
+        </article>
+      </div>
+      <p class="note"><b>Σημείωση.</b> Δεν χρειάζονται τεχνικές γνώσεις. Μπορείτε να προχωράτε και να επιστρέφετε όποτε θέλετε. Η πρόοδός σας αποθηκεύεται.</p>
+    </section>
+
+    <!-- 2. Ρολόι της ημέρας -->
+    <section class="screen" id="s2" data-title="Το ρολόι της ημέρας" data-gate="clock">
+      <h2 tabindex="-1"> Το ρολόι της ημέρας</h2>
+      <p class="lead small">Διαλέξτε την ηλικία του παιδιού και μοιράστε τις 24 ώρες. Για να δώσετε ώρες κάπου, πρέπει να τις πάρετε από κάπου αλλού. <strong>Στόχος: 4/4 στον δείκτη ισορροπίας.</strong></p>
+
+      <div class="age-row" role="group" aria-label="Ηλικία παιδιού">
+        <button class="age-btn" data-age="3-5">3–5 ετών</button>
+        <button class="age-btn active" data-age="6-11">6–11 ετών</button>
+        <button class="age-btn" data-age="12-17">12–17 ετών</button>
+      </div>
+
+      <div class="clock-layout">
+        <div class="donut-wrap">
+          <svg viewBox="0 0 200 200" id="donut" role="img" aria-label="Κυκλικό διάγραμμα 24ώρου">
+            <g transform="rotate(-90 100 100)" id="donutSegs">
+              <circle cx="100" cy="100" r="70" class="ring-bg"/>
+            </g>
+            <text x="100" y="98" text-anchor="middle" class="donut-num" id="donutFree">0</text>
+            <text x="100" y="118" text-anchor="middle" class="donut-sub">ελεύθερες ώρες</text>
+          </svg>
+          <div class="gauge" aria-live="polite">
+            <div class="gauge-title">Δείκτης ισορροπίας: <b id="gaugeScore">0</b>/4</div>
+            <div class="gauge-bar"><i></i><i></i><i></i><i></i></div>
+            <div class="gauge-msg" id="gaugeMsg"></div>
+          </div>
+        </div>
+
+        <div class="clock-panel">
+          <div id="clockRows" class="rows"></div>
+          <ul class="checks" id="clockChecks"></ul>
+          <div class="btn-row">
+            <button class="btn ghost" id="clockHint"> Δείξε μου ένα παράδειγμα</button>
+            <button class="btn ghost" id="clockReset">↺ Επαναφορά</button>
+          </div>
+          <p class="fine">Οι τιμές είναι <b>ενδεικτικές</b>, με βάση γενικές κατευθύνσεις υγείας για κάθε ηλικία. Κάθε παιδί και κάθε οικογένεια είναι διαφορετική.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Κάρτες -->
+    <section class="screen" id="s3" data-title="Τι αλλάζει" data-gate="cards">
+      <h2 tabindex="-1"> Τι αλλάζει όταν η οθόνη παίρνει πολύ χρόνο</h2>
+      <p class="lead small">Πατήστε κάθε κάρτα για να τη γυρίσετε. <span class="counter"><b id="cardsCount">0</b>/5 κάρτες</span></p>
+      <div class="flip-grid" id="flipGrid"></div>
+    </section>
+
+    <!-- 4. Μύθος ή Πραγματικότητα -->
+    <section class="screen" id="s4" data-title="Μύθος ή Πραγματικότητα" data-gate="myth">
+      <h2 tabindex="-1"> Μύθος ή Πραγματικότητα;</h2>
+      <p class="lead small">Διαβάστε τον ισχυρισμό και αποφασίστε. <span class="counter">Σωστές: <b id="mythScore">0</b></span></p>
+      <div class="myth-dots" id="mythDots" aria-hidden="true"></div>
+      <div class="myth-card" id="mythCard" aria-live="polite">
+        <div class="myth-num" id="mythNum"></div>
+        <p class="myth-text" id="mythText"></p>
+        <div class="myth-btns" id="mythBtns">
+          <button class="btn myth-btn fact" data-ans="true">✔ Πραγματικότητα</button>
+          <button class="btn myth-btn myth" data-ans="false">✖ Μύθος</button>
+        </div>
+        <div class="myth-fb" id="mythFb" hidden>
+          <div class="myth-verdict" id="mythVerdict"></div>
+          <p id="mythWhy"></p>
+          <button class="btn primary" id="mythNext">Επόμενος ισχυρισμός →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Σενάριο -->
+    <section class="screen" id="s5" data-title="Σενάριο" data-gate="scenario">
+      <h2 tabindex="-1"> Σενάριο: «Ώρα 21:30»</h2>
+      <div class="scn-layout">
+        <div class="scn-scene" aria-hidden="true">
+          <div class="scn-clock"><span>21:30</span></div>
+          <div class="scn-tablet"><i></i></div>
+          <div class="scn-moon"></div>
+          <div class="scn-stars"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="scn-body">
+          <div class="trust">
+            <div class="trust-label">Εμπιστοσύνη &amp; συνεργασία <b id="trustVal">5</b>/10</div>
+            <div class="trust-bar"><div class="trust-fill" id="trustFill"></div></div>
+          </div>
+          <div class="scn-story" id="scnStory" aria-live="polite"></div>
+          <div class="scn-choices" id="scnChoices"></div>
+          <div class="scn-fb" id="scnFb" hidden></div>
+          <button class="btn primary" id="scnNext" hidden>Συνέχεια →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Κουίζ -->
+    <section class="screen" id="s6" data-title="Κουίζ" data-gate="quiz">
+      <h2 tabindex="-1"> Τελικό κουίζ</h2>
+      <div class="quiz" id="quiz"></div>
+    </section>
+
+    <!-- 7. Σύνοψη -->
+    <section class="screen" id="s7" data-title="Σύνοψη">
+      <div class="badge-wrap" id="badgeWrap">
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="bd-ring"/><path d="M36 62 L54 80 L86 42" class="bd-check"/></svg>
+        </div>
+        <div>
+          <h2 tabindex="-1">Ολοκληρώσατε την Ενότητα 1!</h2>
+          <p class="lead small" id="finalLine"></p>
+        </div>
+      </div>
+      <h3 class="sub">Τα 5 βασικά σημεία</h3>
+      <ol class="takeaways">
+        <li style="--d:0"><b>Ο χρόνος είναι περιορισμένος.</b> Κάθε ώρα οθόνης αντικαθιστά κάτι άλλο: ύπνο, κίνηση, παιχνίδι, οικογένεια.</li>
+        <li style="--d:1"><b>Μετράει το «τι» και το «πώς», όχι μόνο το «πόσο».</b> Περιεχόμενο, πλαίσιο και εάν είμαστε μαζί αλλάζουν το αποτέλεσμα.</li>
+        <li style="--d:2"><b>Ο ύπνος προστατεύεται πρώτος.</b> Οθόνες εκτός υπνοδωματίου και ήρεμη βραδινή ρουτίνα.</li>
+        <li style="--d:3"><b>Προειδοποίηση και εναλλακτική.</b> Το «κλείσιμο» γίνεται ευκολότερο όταν προετοιμάζεται και όταν υπάρχει κάτι ευχάριστο μετά.</li>
+        <li style="--d:4"><b>Δίνουμε το παράδειγμα.</b> Οι κανόνες δουλεύουν καλύτερα όταν συμφωνούνται από κοινού και ισχύουν και για τους μεγάλους.</li>
+      </ol>
+      <div class="next-box">
+        <b>Επόμενη ενότητα:</b> Social media, παιχνίδια &amp; πλατφόρμες. Μπορείτε να κλείσετε αυτό το παράθυρο και να συνεχίσετε από το μάθημα.
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="navbar">
+    <button class="btn ghost" id="btnBack" data-action="back">← Πίσω</button>
+    <div class="gate-hint" id="gateHint" aria-live="polite"></div>
+    <button class="btn primary" id="btnNext" data-action="next">Συνέχεια →</button>
+  </footer>
+</div>
+
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+
+<script src="js/scorm.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

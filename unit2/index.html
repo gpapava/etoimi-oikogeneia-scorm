@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social media, παιχνίδια &amp; πλατφόρμες</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <div class="brand-small">Ψηφιακή Ανατροφή · Ενότητα 2</div>
+        <div class="brand-title">Social media, παιχνίδια &amp; πλατφόρμες</div>
+      </div>
+    </div>
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="top-right">
+      <div class="step-label" id="stepLabel">1 / 9</div>
+      <button class="home-btn" id="btnHome" type="button" aria-label="Επιστροφή στην αρχή" title="Επιστροφή στην αρχή">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h5v-5.5h3v5.5h5V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="stage">
+
+    <!-- 0. Εισαγωγή -->
+    <section class="screen" id="s0" data-title="Καλώς ήρθατε">
+      <div class="hero">
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 260 260" class="phone-hero">
+            <g class="bubL"><rect x="6" y="52" width="76" height="40" rx="14" class="hb-a"/><path d="M26 92 L22 106 L40 92Z" class="hb-a"/><circle cx="28" cy="72" r="4" class="hb-d"/><circle cx="44" cy="72" r="4" class="hb-d"/><circle cx="60" cy="72" r="4" class="hb-d"/></g>
+            <g class="bubR"><rect x="182" y="150" width="72" height="38" rx="14" class="hb-b"/><path d="M234 188 L240 202 L222 188Z" class="hb-b"/><path d="M198 169h40" class="hb-line"/></g>
+            <rect x="72" y="14" width="116" height="232" rx="24" class="ph-body"/>
+            <rect x="80" y="26" width="100" height="208" rx="16" class="ph-screen"/>
+            <rect x="112" y="18" width="36" height="5" rx="2.5" class="ph-notch"/>
+            <g class="tiles">
+              <rect class="tile t1" style="--i:0" x="90" y="46" width="32" height="32" rx="9"/>
+              <rect class="tile t2" style="--i:1" x="132" y="46" width="32" height="32" rx="9"/>
+              <rect class="tile t3" style="--i:2" x="90" y="90" width="32" height="32" rx="9"/>
+              <rect class="tile t4" style="--i:3" x="132" y="90" width="32" height="32" rx="9"/>
+              <rect class="tile t5" style="--i:4" x="90" y="134" width="32" height="32" rx="9"/>
+              <rect class="tile t6" style="--i:5" x="132" y="134" width="32" height="32" rx="9"/>
+            </g>
+            <rect x="90" y="184" width="74" height="10" rx="5" class="ph-bar"/>
+            <rect x="90" y="202" width="50" height="10" rx="5" class="ph-bar"/>
+            <g class="badge-n"><circle cx="164" cy="46" r="11"/><text x="164" y="51" text-anchor="middle">3</text></g>
+          </svg>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow">Ψηφιακή Ανατροφή: Γονείς, Παιδιά, Οθόνες &amp; AI</p>
+          <h1 tabindex="-1">Social media, παιχνίδια &amp; πλατφόρμες</h1>
+          <p class="lead">Οι εφαρμογές και τα παιχνίδια είναι φτιαγμένα να μας κρατούν μέσα. Σε αυτή την ενότητα θα δείτε πώς το κάνουν, θα ρυθμίσετε ένα προφίλ με ασφάλεια και θα μάθετε πώς να μιλάτε με το παιδί όταν λέει «όλοι οι φίλοι μου το έχουν!».</p>
+          <div class="meta-row">
+            <span class="chip">~ 30–35 λεπτά</span>
+            <span class="chip">5 διαδραστικές δραστηριότητες</span>
+            <span class="chip">Τελικό κουίζ</span>
+          </div>
+          <button class="btn primary big" data-action="next">Ξεκινάμε →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Στόχοι -->
+    <section class="screen" id="s1" data-title="Τι θα μάθετε">
+      <h2 tabindex="-1">Τι θα κατακτήσετε σε αυτή την ενότητα</h2>
+      <div class="goal-grid">
+        <article class="goal" style="--d:0"><div class="goal-ico" aria-hidden="true">01</div><h3>Να καταλαβαίνετε</h3><p>πώς οι εφαρμογές και τα παιχνίδια κρατούν την προσοχή του παιδιού και πού κρύβονται οι κίνδυνοι και οι ευκαιρίες.</p></article>
+        <article class="goal" style="--d:1"><div class="goal-ico" aria-hidden="true">02</div><h3>Να ρυθμίζετε</h3><p>το απόρρητο και τις αγορές σε ένα προφίλ ή παιχνίδι, ώστε το παιδί να κινείται με μεγαλύτερη ασφάλεια.</p></article>
+        <article class="goal" style="--d:2"><div class="goal-ico" aria-hidden="true">03</div><h3>Να συζητάτε</h3><p>με το παιδί για φίλτρα, σύγκριση και κανόνες, χωρίς να καταλήγετε σε καβγά.</p></article>
+      </div>
+      <p class="note"><b>Σημείωση.</b> Δεν χρειάζονται τεχνικές γνώσεις. Δεν αναφέρουμε συγκεκριμένες εφαρμογές, γιατί τα ονόματα αλλάζουν, αλλά οι μηχανισμοί μένουν ίδιοι.</p>
+    </section>
+
+    <!-- 2. Μηχανισμοί προσοχής -->
+    <section class="screen" id="s2" data-title="Πώς μας κρατούν" data-gate="mech">
+      <h2 tabindex="-1">Πώς μας κρατά μια εφαρμογή</h2>
+      <p class="lead small">Πατήστε τα 4 σημεία στο κινητό και δείτε τι κρύβουν. <span class="counter"><b id="mechCount">0</b>/4 μηχανισμοί</span></p>
+      <div class="house-layout">
+        <div class="phone-mock" id="phoneMock" aria-label="Κινητό με ροή περιεχομένου">
+          <div class="pm-screen">
+            <div class="pm-feed" id="pmFeed" aria-hidden="true"></div>
+            <div class="pm-top" aria-hidden="true"><span class="pm-time">9:41</span><span class="pm-pill"></span></div>
+            <div id="mechLayer"></div>
+          </div>
+        </div>
+        <div class="hs-panel" id="mechPanel" aria-live="polite">
+          <div class="hs-empty">Πατήστε ένα από τα τέσσερα σημεία στο κινητό.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Ρυθμίσεις απορρήτου -->
+    <section class="screen" id="s3" data-title="Ρυθμίσεις προφίλ" data-gate="settings">
+      <h2 tabindex="-1">Ρυθμίστε το προφίλ της Μαρίας</h2>
+      <p class="lead small">Το προφίλ ξεκινά με επικίνδυνες ρυθμίσεις. Γυρίστε τους διακόπτες ώστε και οι 6 να γίνουν ασφαλείς. <span class="counter"><b id="tgCount">0</b>/6 ασφαλείς</span></p>
+      <div class="tg-layout">
+        <div class="tg-side">
+          <div class="tg-avatar" id="tgAvatar">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" class="av-bg"/><circle cx="60" cy="48" r="20" class="av-head"/><path d="M22 104 C26 78 94 78 98 104" class="av-body"/></svg>
+            <span class="lockbadge" id="lockBadge"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+          </div>
+          <div class="tg-ring" aria-live="polite">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="rbg"/><circle cx="60" cy="60" r="50" class="rfg" id="tgRing"/></svg>
+            <b id="tgPct">0%</b>
+          </div>
+          <div class="tg-cap">Ασφάλεια προφίλ</div>
+        </div>
+        <div class="tg-list" id="tgList"></div>
+      </div>
+      <p class="note"><b>Σημείωση.</b> Τα ονόματα των ρυθμίσεων διαφέρουν από εφαρμογή σε εφαρμογή, όμως οι ιδέες είναι κοινές. Οι περισσότερες πλατφόρμες ορίζουν στους όρους χρήσης τους κατώτατο όριο ηλικίας (συχνά 13 ετών), γι' αυτό ελέγχετε πάντα τους όρους κάθε εφαρμογής.</p>
+    </section>
+
+    <!-- 4. Κουτιά εκπλήξεων -->
+    <section class="screen" id="s4" data-title="Κουτιά εκπλήξεων" data-gate="loot">
+      <h2 tabindex="-1">Το κουτί εκπλήξεων</h2>
+      <p class="lead small">Σε πολλά παιχνίδια οι παίκτες αγοράζουν «κουτιά» με τυχαία αντικείμενα. Ανοίξτε 5 κουτιά με φανταστικά χρήματα και δείτε τι συμβαίνει. <span class="counter"><b id="lootCount">0</b>/5 κουτιά</span></p>
+      <div class="loot-layout">
+        <div class="loot-stage">
+          <div class="loot-item" id="lootItem" aria-live="polite"></div>
+          <svg viewBox="0 0 200 170" class="chest" id="chest" aria-hidden="true">
+            <ellipse cx="100" cy="158" rx="70" ry="8" class="ch-shadow"/>
+            <rect x="40" y="82" width="120" height="68" rx="10" class="ch-base"/>
+            <rect x="40" y="104" width="120" height="8" class="ch-band"/>
+            <g class="lid"><path d="M40 82 V66 a24 24 0 0 1 24 -24 H136 a24 24 0 0 1 24 24 V82 Z" class="ch-lid"/><rect x="40" y="72" width="120" height="8" class="ch-band"/></g>
+            <rect x="88" y="90" width="24" height="22" rx="5" class="ch-lock"/>
+            <circle cx="100" cy="100" r="3" class="ch-key"/>
+          </svg>
+          <button class="btn primary big" id="lootBtn" type="button">Άνοιξε κουτί · 1,99 €</button>
+        </div>
+        <div class="loot-side">
+          <div class="loot-stats">
+            <div><span>Κουτιά</span><b id="lootN">0</b></div>
+            <div><span>Έξοδα</span><b id="lootSpent">0,00 €</b></div>
+            <div><span>Θρυλικά</span><b id="lootLeg">0</b></div>
+          </div>
+          <ul class="odds" aria-label="Πιθανότητες">
+            <li><i class="r1"></i>Κοινό <b>70%</b></li>
+            <li><i class="r2"></i>Ασυνήθιστο <b>24%</b></li>
+            <li><i class="r3"></i>Σπάνιο <b>5%</b></li>
+            <li><i class="r4"></i>Θρυλικό <b>1%</b></li>
+          </ul>
+          <div class="fixbox" id="lootFb" hidden>
+            <b>Τι παρατηρείτε;</b> Η ανταμοιβή είναι τυχαία και συνήθως κοινή. Όμως η προσμονή του «ίσως το επόμενο» κάνει πολλούς παίκτες να ξαναδοκιμάζουν, όπως στα φρουτάκια.
+            <ul>
+              <li>Ρυθμίστε έγκριση ή όριο για αγορές εντός εφαρμογής.</li>
+              <li>Μιλήστε για το πραγματικό κόστος και για την τύχη.</li>
+              <li>Όπου γίνεται, προτιμήστε παιχνίδια χωρίς τυχαία κουτιά.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Φίλτρα -->
+    <section class="screen" id="s5" data-title="Φίλτρα και πραγματικότητα" data-gate="filter">
+      <h2 tabindex="-1">Φίλτρο ή πραγματικότητα;</h2>
+      <p class="lead small">Σύρετε τον διακόπτη μέχρι τέρμα δεξιά και τέρμα αριστερά, και δείτε την ίδια φωτογραφία με και χωρίς φίλτρο.</p>
+      <div class="cmp-layout">
+        <div class="cmp-wrap">
+          <div class="cmp" id="cmp" style="--v:50">
+            <svg viewBox="0 0 200 200" class="cmp-real" aria-hidden="true">
+              <rect width="200" height="200" fill="#e8eef5"/>
+              <path d="M24 200 C26 150 70 142 100 142 C130 142 174 150 176 200Z" fill="#8fb3e6" stroke="#3d4260" stroke-width="3"/>
+              <rect x="88" y="124" width="24" height="26" fill="#eab99c"/>
+              <ellipse cx="100" cy="92" rx="48" ry="55" fill="#f1c9ae" stroke="#3d4260" stroke-width="3"/>
+              <path d="M52 88 C48 36 152 36 148 88 C140 62 60 62 52 88Z" fill="#8a6a52" stroke="#3d4260" stroke-width="3"/>
+              <circle cx="82" cy="94" r="4" fill="#3d4260"/><circle cx="118" cy="94" r="4" fill="#3d4260"/>
+              <path d="M74 103 q8 5 16 0M110 103 q8 5 16 0" fill="none" stroke="#c9967d" stroke-width="2"/>
+              <circle cx="72" cy="112" r="2.5" fill="#dc9d85"/><circle cx="130" cy="108" r="2.5" fill="#dc9d85"/><circle cx="108" cy="70" r="2.5" fill="#dc9d85"/><circle cx="92" cy="114" r="2" fill="#dc9d85"/>
+              <path d="M88 124 Q100 128 112 124" fill="none" stroke="#3d4260" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <svg viewBox="0 0 200 200" class="cmp-filter" aria-hidden="true">
+              <rect width="200" height="200" fill="#fbd6c4"/>
+              <path d="M100 8l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fffefa"/><path d="M168 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fffefa"/><path d="M30 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fffefa"/>
+              <ellipse cx="74" cy="34" rx="13" ry="34" fill="#fffefa" stroke="#3d4260" stroke-width="3"/><ellipse cx="74" cy="36" rx="6" ry="22" fill="#f8d3de"/>
+              <ellipse cx="126" cy="34" rx="13" ry="34" fill="#fffefa" stroke="#3d4260" stroke-width="3"/><ellipse cx="126" cy="36" rx="6" ry="22" fill="#f8d3de"/>
+              <path d="M24 200 C26 150 70 142 100 142 C130 142 174 150 176 200Z" fill="#f8d3de" stroke="#3d4260" stroke-width="3"/>
+              <rect x="88" y="124" width="24" height="26" fill="#fde6d9"/>
+              <ellipse cx="100" cy="92" rx="48" ry="55" fill="#fde6d9" stroke="#3d4260" stroke-width="3"/>
+              <path d="M52 88 C48 36 152 36 148 88 C140 62 60 62 52 88Z" fill="#c9a07e" stroke="#3d4260" stroke-width="3"/>
+              <circle cx="80" cy="94" r="9" fill="#fff" stroke="#3d4260" stroke-width="3"/><circle cx="120" cy="94" r="9" fill="#fff" stroke="#3d4260" stroke-width="3"/>
+              <circle cx="80" cy="95" r="5" fill="#3d4260"/><circle cx="120" cy="95" r="5" fill="#3d4260"/><circle cx="82" cy="92" r="2" fill="#fff"/><circle cx="122" cy="92" r="2" fill="#fff"/>
+              <circle cx="68" cy="112" r="8" fill="#f4a4a4" opacity=".6"/><circle cx="132" cy="112" r="8" fill="#f4a4a4" opacity=".6"/>
+              <path d="M84 120 Q100 138 116 120" fill="#fff" stroke="#3d4260" stroke-width="3" stroke-linejoin="round"/>
+            </svg>
+            <div class="cmp-line" aria-hidden="true"></div>
+            <span class="cmp-tag l">Με φίλτρο</span><span class="cmp-tag r">Χωρίς φίλτρο</span>
+          </div>
+          <input type="range" id="cmpRange" min="0" max="100" value="50" aria-label="Σύρετε για να συγκρίνετε φωτογραφία με φίλτρο και χωρίς φίλτρο">
+          <div class="cmp-likes"><div class="lk l"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg> 1.248</div><div class="lk r"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg> 34</div></div>
+        </div>
+        <div class="cmp-text">
+          <div class="cmp-wait" id="cmpWait">Σύρετε τον διακόπτη τέρμα αριστερά και τέρμα δεξιά για να συνεχίσετε.</div>
+          <div class="cmp-reveal" id="cmpReveal" hidden>
+            <div class="fixbox"><b>Τι βλέπουμε;</b> Η ίδια φωτογραφία, αλλά με πολύ διαφορετικό αποτέλεσμα και διαφορετικά «like». Όταν το παιδί συγκρίνει τον εαυτό του με επεξεργασμένες εικόνες, μπορεί να νιώσει ότι δεν είναι αρκετό.</div>
+            <h3>Ερωτήσεις για να ξεκινήσετε τη συζήτηση</h3>
+            <ul class="qs">
+              <li>Ποιες από τις φωτογραφίες που βλέπεις νομίζεις ότι είναι επεξεργασμένες;</li>
+              <li>Πώς νιώθεις όταν βλέπεις τέτοιες φωτογραφίες;</li>
+              <li>Θα ανέβαζες φωτογραφία χωρίς φίλτρο; Τι θα σε προβλημάτιζε;</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Σενάριο -->
+    <section class="screen" id="s6" data-title="Σενάριο" data-gate="scenario">
+      <h2 tabindex="-1">Σενάριο: «Όλοι οι φίλοι μου το έχουν!»</h2>
+      <div class="scn-layout">
+        <div class="scn-scene chat" id="scnScene" aria-hidden="true">
+          <div class="bub b1">Όλοι οι φίλοι μου το έχουν!</div>
+          <div class="bub b2">Μόνο εγώ δεν το έχω</div>
+          <div class="bub b3">Σε παρακαλώ, σε παρακαλώ</div>
+          <div class="chat-block">Συμφωνία!</div>
+        </div>
+        <div class="scn-body">
+          <div class="trust">
+            <div class="trust-label">Εμπιστοσύνη &amp; συνεργασία <b id="trustVal">5</b>/10</div>
+            <div class="trust-bar"><div class="trust-fill" id="trustFill"></div></div>
+          </div>
+          <div class="scn-story" id="scnStory" aria-live="polite"></div>
+          <div class="scn-choices" id="scnChoices"></div>
+          <div class="scn-fb" id="scnFb" hidden></div>
+          <button class="btn primary" id="scnNext" hidden>Συνέχεια →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Κουίζ -->
+    <section class="screen" id="s7" data-title="Κουίζ" data-gate="quiz">
+      <h2 tabindex="-1">Τελικό κουίζ</h2>
+      <div class="quiz" id="quiz"></div>
+    </section>
+
+    <!-- 8. Σύνοψη -->
+    <section class="screen" id="s8" data-title="Σύνοψη">
+      <div class="badge-wrap" id="badgeWrap">
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="bd-ring"/><path d="M36 62 L54 80 L86 42" class="bd-check"/></svg>
+        </div>
+        <div>
+          <h2 tabindex="-1">Ολοκληρώσατε την Ενότητα 2!</h2>
+          <p class="lead small" id="finalLine"></p>
+        </div>
+      </div>
+      <h3 class="sub">Τα 5 βασικά σημεία</h3>
+      <ol class="takeaways">
+        <li style="--d:0"><b>Οι εφαρμογές σχεδιάζονται για να μας κρατούν.</b> Άπειρο scroll, ειδοποιήσεις, σερί ημερών και like δουλεύουν πάνω στην ανάγκη μας για επιβράβευση.</li>
+        <li style="--d:1"><b>Ρυθμίζουμε το απόρρητο μαζί με το παιδί.</b> Ιδιωτικός λογαριασμός, χωρίς τοποθεσία και μηνύματα μόνο από γνωστούς.</li>
+        <li style="--d:2"><b>Προσοχή στις τυχαίες ανταμοιβές.</b> Τα κουτιά εκπλήξεων ενθαρρύνουν επαναλαμβανόμενες αγορές. Βάζουμε έγκριση ή όριο.</li>
+        <li style="--d:3"><b>Μιλάμε για τις εικόνες.</b> Τα φίλτρα και τα like δεν δείχνουν την πραγματικότητα ούτε την αξία ενός ανθρώπου.</li>
+        <li style="--d:4"><b>Το «όλοι το έχουν» θέλει ενδιαφέρον, όχι άρνηση ή αδιαφορία.</b> Βλέπουμε μαζί τους όρους, συμφωνούμε κανόνες και τους ελέγχουμε στην πορεία.</li>
+      </ol>
+      <div class="next-box">
+        <b>Επόμενη ενότητα:</b> Η τεχνητή νοημοσύνη στη ζωή των παιδιών. Μπορείτε να κλείσετε αυτό το παράθυρο και να συνεχίσετε από το μάθημα.
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="navbar">
+    <button class="btn ghost" id="btnBack" data-action="back">← Πίσω</button>
+    <div class="gate-hint" id="gateHint" aria-live="polite"></div>
+    <button class="btn primary" id="btnNext" data-action="next">Συνέχεια →</button>
+  </footer>
+</div>
+
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+
+<script src="js/scorm.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
